@@ -1,0 +1,43 @@
+{
+  "mappings": {
+    "properties": {
+      "timestamp": {
+        "type": "date"
+      },
+      "source": {
+        "type": "keyword"
+      },
+      "lang": {
+        "type": "keyword"
+      },
+      "title": {
+        "type": "text"
+      },
+      "text": {
+        "type": "text"
+      },
+      "clean_text": {
+        "type": "text"
+      },
+      "entities": {
+        "type": "keyword"
+      },
+      "topics": {
+        "type": "keyword"
+      },
+      "sentiment": {
+        "properties": {
+          "label": {
+            "type": "keyword"
+          },
+          "score": {
+            "type": "float"
+          }
+        }
+      },
+      "url": {
+        "type": "keyword"
+      }
+    }
+  }
+}

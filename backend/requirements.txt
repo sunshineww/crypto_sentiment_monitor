@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+elasticsearch==8.14.0
+requests
+feedparser
+langdetect
+transformers
+sentence-transformers
+scikit-learn
+pandas
+numpy
+regex
+tqdm
